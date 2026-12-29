@@ -9,7 +9,7 @@ description: "لا يجمع Nexo Remote أيًا من بياناتك ولا ير
 
 *آخر تحديث: 29 ديسمبر 2026*
 
-Nexo Remote تطبيق لنظام macOS يصل جهاز Mac بالخوادم التي تعدّها أنت (SFTP وFTP وWebDAV وAmazon S3 أو المتوافقة معه وCloudflare R2 وSMB وNFS وVNC وRDP) ويعرضها في Finder.
+Nexo Remote تطبيق لنظام macOS يصل جهاز Mac بالخوادم التي تعدّها أنت (SFTP وFTP وWebDAV وAmazon S3 أو المتوافقة معه وCloudflare R2 وSMB وAFP وNFS وVNC وRDP) ويعرضها في Finder.
 
 ## ملخص
 

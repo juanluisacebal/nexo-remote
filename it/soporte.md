@@ -38,7 +38,7 @@ Nexo Remote ricorda l’identità di ogni server SSH. Un cambiamento può dipend
 
 Nexo Remote controlla le modifiche ogni 2 minuti. Per vederle subito, fai clic su **Aggiorna** nell’app.
 
-### Come viene montata una cartella SMB o NFS?
+### Come viene montata una cartella SMB, AFP o NFS?
 
 Nexo Remote la passa a macOS, che la monta con il supporto integrato. Per le cartelle SMB, macOS ti chiede la password.
 
@@ -54,3 +54,4 @@ Nel portachiavi di macOS. Nexo Remote le usa solo per collegarsi ai tuoi server.
 
 - FTP con TLS (FTPS) non è ancora supportato. Usa SFTP se il server lo consente.
 - Amazon S3 e Cloudflare R2: massimo 5 GB per file.
+- AFP è disponibile solo fino a macOS 26. Apple lo ha rimosso in macOS 27.

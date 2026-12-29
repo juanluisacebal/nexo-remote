@@ -9,7 +9,7 @@ description: "Nexo Remoteは、お客様のデータを収集、送信、販売�
 
 *最終更新日：2026年12月29日*
 
-Nexo Remoteは、設定したサーバ（SFTP、FTP、WebDAV、Amazon S3または互換サービス、Cloudflare R2、SMB、NFS、VNC、RDP）にMacを接続し、Finderに表示するmacOS用アプリです。
+Nexo Remoteは、設定したサーバ（SFTP、FTP、WebDAV、Amazon S3または互換サービス、Cloudflare R2、SMB、AFP、NFS、VNC、RDP）にMacを接続し、Finderに表示するmacOS用アプリです。
 
 ## 概要
 

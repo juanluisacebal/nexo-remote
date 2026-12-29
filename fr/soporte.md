@@ -38,7 +38,7 @@ Nexo Remote mémorise l’identité de chaque serveur SSH. Un changement peut ê
 
 Nexo Remote recherche les modifications toutes les 2 minutes. Pour les voir tout de suite, cliquez sur **Actualiser** dans l’app.
 
-### Comment un dossier SMB ou NFS est-il monté ?
+### Comment un dossier SMB, AFP ou NFS est-il monté ?
 
 Nexo Remote le confie à macOS, qui le monte avec sa prise en charge intégrée. Pour les dossiers SMB, macOS vous demande le mot de passe.
 
@@ -54,3 +54,4 @@ Dans le trousseau de macOS. Nexo Remote ne les utilise que pour se connecter à 
 
 - FTP avec TLS (FTPS) n’est pas encore pris en charge. Utilisez SFTP si votre serveur le permet.
 - Amazon S3 et Cloudflare R2 : 5 Go maximum par fichier.
+- AFP n’est disponible que jusqu’à macOS 26. Apple l’a supprimé dans macOS 27.

@@ -38,7 +38,7 @@ Nexo Remote는 각 SSH 서버의 신원을 기억합니다. 서버를 다시 설
 
 Nexo Remote는 2분마다 변경 사항을 확인합니다. 바로 보려면 앱에서 **새로 고침** 버튼을 클릭하십시오.
 
-### SMB 또는 NFS 폴더는 어떻게 마운트됩니까?
+### SMB, AFP 또는 NFS 폴더는 어떻게 마운트됩니까?
 
 Nexo Remote가 macOS에 전달하면 macOS가 기본 지원 기능으로 마운트합니다. SMB 폴더의 경우 macOS가 암호를 요청합니다.
 
@@ -54,3 +54,4 @@ macOS 키체인에 있습니다. Nexo Remote는 사용자의 서버에 연결할
 
 - TLS를 사용하는 FTP(FTPS)는 아직 지원되지 않습니다. 서버에서 허용한다면 SFTP를 사용하십시오.
 - Amazon S3 및 Cloudflare R2: 파일당 최대 5GB.
+- AFP는 macOS 26까지만 사용할 수 있습니다. Apple이 macOS 27에서 제거했습니다.

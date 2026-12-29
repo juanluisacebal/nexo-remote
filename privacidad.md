@@ -9,7 +9,7 @@ description: "Nexo Remote no recoge, no envía y no vende ningún dato tuyo."
 
 *Última actualización: 29 de diciembre de 2026*
 
-Nexo Remote es una app para macOS que conecta tu Mac con servidores que tú configuras (SFTP, FTP, WebDAV, Amazon S3 o compatibles, Cloudflare R2, SMB, NFS, VNC y RDP) y los muestra en Finder.
+Nexo Remote es una app para macOS que conecta tu Mac con servidores que tú configuras (SFTP, FTP, WebDAV, Amazon S3 o compatibles, Cloudflare R2, SMB, AFP, NFS, VNC y RDP) y los muestra en Finder.
 
 ## Resumen
 

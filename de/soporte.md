@@ -38,7 +38,7 @@ Nexo Remote merkt sich die Identität jedes SSH-Servers. Eine Änderung kann an 
 
 Nexo Remote prüft alle 2 Minuten auf Änderungen. Um sie sofort zu sehen, klicke in der App auf **Aktualisieren**.
 
-### Wie wird ein SMB- oder NFS-Ordner eingebunden?
+### Wie wird ein SMB-, AFP- oder NFS-Ordner eingebunden?
 
 Nexo Remote übergibt ihn an macOS, das ihn mit der integrierten Unterstützung einbindet. Bei SMB-Ordnern fragt macOS nach dem Passwort.
 
@@ -54,3 +54,4 @@ Im Schlüsselbund von macOS. Nexo Remote verwendet sie nur, um sich mit deinen S
 
 - FTP mit TLS (FTPS) wird noch nicht unterstützt. Verwende SFTP, wenn dein Server es erlaubt.
 - Amazon S3 und Cloudflare R2: höchstens 5 GB pro Datei.
+- AFP ist nur bis macOS 26 verfügbar. Apple hat es in macOS 27 entfernt.
