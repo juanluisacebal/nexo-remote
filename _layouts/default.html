@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: "es" -%}
+{%- assign doc = page.doc | default: "index" %}
+<html lang="{{ lang }}"{% if lang == "ar" %} dir="rtl"{% endif %}>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    {% for l in site.data.languages %}{% if l.code == "es" %}{% assign dir = "/" %}{% else %}{% assign dir = "/" | append: l.code | append: "/" %}{% endif -%}
+    <link rel="alternate" hreflang="{{ l.code }}" href="{{ dir | append: doc | append: ".html" | absolute_url }}">
+    {% endfor -%}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+    <style>
+      .languages { font-size: 14px; line-height: 2; margin-bottom: 24px; }
+      .languages a, .languages strong { margin-inline-end: 12px; white-space: nowrap; }
+      [dir="rtl"] .markdown-body ul, [dir="rtl"] .markdown-body ol { padding-left: 0; padding-right: 2em; }
+    </style>
+    {%- if lang == "es" %}
+    <script>
+      // The app and the App Store always link to the Spanish address. Open the reader's language,
+      // unless they chose Spanish in the menu (#es).
+      (function () {
+        if (location.hash === "#es") return;
+        var codes = {{ site.data.languages | map: "code" | jsonify }};
+        var wanted = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < wanted.length; i++) {
+          var tag = wanted[i], base = tag.split("-")[0].toLowerCase(), code = base;
+          if (base === "pt") code = "pt-BR";
+          if (base === "zh") code = /hant|-(tw|hk|mo)/i.test(tag) ? "zh-Hant" : "zh-Hans";
+          if (code === "es") return;
+          if (codes.indexOf(code) !== -1) {
+            location.replace("{{ "/" | relative_url }}" + code + "/{{ doc }}.html");
+            return;
+          }
+        }
+        location.replace("{{ "/en/" | relative_url }}{{ doc }}.html");
+      })();
+    </script>
+    {%- endif %}
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      <nav class="languages">
+        {% for l in site.data.languages %}{% if l.code == "es" %}{% assign dir = "/" %}{% assign hash = "#es" %}{% else %}{% assign dir = "/" | append: l.code | append: "/" %}{% assign hash = "" %}{% endif -%}
+        {% if l.code == lang %}<strong lang="{{ l.code }}">{{ l.name }}</strong>{% else %}<a lang="{{ l.code }}" hreflang="{{ l.code }}" href="{{ dir | append: doc | append: ".html" | relative_url }}{{ hash }}">{{ l.name }}</a>{% endif %}
+        {% endfor -%}
+      </nav>
+      {{ content }}
+    </div>
+  </body>
+</html>
