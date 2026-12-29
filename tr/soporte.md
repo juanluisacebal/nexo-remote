@@ -38,7 +38,7 @@ Nexo Remote her SSH sunucusunun kimliğini hatırlar. Değişiklik, sunucunun ye
 
 Nexo Remote değişiklikleri 2 dakikada bir denetler. Hemen görmek için uygulamada **Yenile** düğmesini tıklayın.
 
-### SMB veya NFS klasörü nasıl bağlanır?
+### SMB, AFP veya NFS klasörü nasıl bağlanır?
 
 Nexo Remote klasörü macOS’e iletir; macOS da onu yerleşik desteğiyle bağlar. SMB klasörlerinde macOS parolayı sorar.
 
@@ -54,3 +54,4 @@ macOS anahtar zincirinde. Nexo Remote onları yalnızca sunucularınıza bağlan
 
 - TLS ile FTP (FTPS) henüz desteklenmiyor. Sunucunuz izin veriyorsa SFTP kullanın.
 - Amazon S3 ve Cloudflare R2: dosya başına en fazla 5 GB.
+- AFP yalnızca macOS 26 ve önceki sürümlerde kullanılabilir. Apple, macOS 27’de kaldırdı.

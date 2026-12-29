@@ -38,7 +38,7 @@ Nexo Remote 會記住每部 SSH 伺服器的身分。發生變更可能是因為
 
 Nexo Remote 每 2 分鐘檢查一次更動。若要立即查看，請在 App 中按一下 **重新整理**。
 
-### SMB 或 NFS 檔案夾如何掛載？
+### SMB、AFP 或 NFS 檔案夾如何掛載？
 
 Nexo Remote 會將其交給 macOS，由 macOS 使用內建支援來掛載。對於 SMB 檔案夾，macOS 會要求輸入密碼。
 
@@ -54,3 +54,4 @@ VNC 會使用 macOS 的 **螢幕共享** 打開。RDP 需要用戶端，例如 M
 
 - 尚不支援使用 TLS 的 FTP（FTPS）。如果伺服器允許，請使用 SFTP。
 - Amazon S3 和 Cloudflare R2：每個檔案最大 5 GB。
+- AFP 僅適用於 macOS 26 和較早版本。Apple 已在 macOS 27 中將其移除。

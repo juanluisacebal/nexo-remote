@@ -38,7 +38,7 @@ Nexo Remoteは各SSHサーバの識別情報を記憶します。変わった場
 
 Nexo Remoteは2分ごとに変更を確認します。すぐに表示するには、アプリで **更新** をクリックしてください。
 
-### SMBやNFSのフォルダはどのようにマウントされますか？
+### SMB、AFP、NFSのフォルダはどのようにマウントされますか？
 
 Nexo RemoteがmacOSに渡し、macOSが標準機能でマウントします。SMBフォルダの場合は、macOSがパスワードを要求します。
 
@@ -54,3 +54,4 @@ macOSのキーチェーンです。Nexo Remoteは、お使いのサーバへの�
 
 - TLSを使ったFTP（FTPS）にはまだ対応していません。サーバが対応している場合はSFTPを使ってください。
 - Amazon S3とCloudflare R2：1ファイルにつき最大5 GB。
+- AFPはmacOS 26までのみ利用できます。AppleがmacOS 27で削除しました。

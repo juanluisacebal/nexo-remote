@@ -38,7 +38,7 @@ Nexo Remote kommer ihåg varje SSH-servers identitet. En ändring kan bero på a
 
 Nexo Remote söker efter ändringar varannan minut. Klicka på **Uppdatera** i appen om du vill se dem direkt.
 
-### Hur ansluts en SMB- eller NFS-mapp?
+### Hur ansluts en SMB-, AFP- eller NFS-mapp?
 
 Nexo Remote lämnar över den till macOS, som ansluter den med sitt inbyggda stöd. För SMB-mappar frågar macOS efter lösenordet.
 
@@ -54,3 +54,4 @@ I nyckelringen i macOS. Nexo Remote använder dem bara för att ansluta till din
 
 - FTP med TLS (FTPS) stöds inte ännu. Använd SFTP om servern tillåter det.
 - Amazon S3 och Cloudflare R2: högst 5 GB per fil.
+- AFP är bara tillgängligt till och med macOS 26. Apple tog bort det i macOS 27.
