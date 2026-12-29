@@ -55,3 +55,4 @@ VNC 會使用 macOS 的 **螢幕共享** 打開。RDP 需要用戶端，例如 M
 - 尚不支援使用 TLS 的 FTP（FTPS）。如果伺服器允許，請使用 SFTP。
 - Amazon S3 和 Cloudflare R2：每個檔案最大 5 GB。
 - AFP 僅適用於 macOS 26 和較早版本。Apple 已在 macOS 27 中將其移除。
+- NFS 僅適用於 macOS 26 或以上版本。

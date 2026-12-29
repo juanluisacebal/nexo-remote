@@ -55,3 +55,4 @@ description: "يصل Nexo Remote جهاز Mac بالخوادم البعيدة و
 - لا يتم دعم FTP مع TLS ‏(FTPS) بعد. استخدم SFTP إذا كان خادمك يسمح بذلك.
 - Amazon S3 وCloudflare R2: الحد الأقصى 5 غيغابايت لكل ملف.
 - لا يتوفر AFP إلا حتى macOS 26. أزالته Apple في macOS 27.
+- لا يتوفر NFS إلا في macOS 26 أو أحدث.

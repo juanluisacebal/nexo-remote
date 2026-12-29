@@ -55,3 +55,4 @@ I nyckelringen i macOS. Nexo Remote använder dem bara för att ansluta till din
 - FTP med TLS (FTPS) stöds inte ännu. Använd SFTP om servern tillåter det.
 - Amazon S3 och Cloudflare R2: högst 5 GB per fil.
 - AFP är bara tillgängligt till och med macOS 26. Apple tog bort det i macOS 27.
+- NFS är bara tillgängligt på macOS 26 eller senare.

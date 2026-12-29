@@ -55,3 +55,4 @@ macOSのキーチェーンです。Nexo Remoteは、お使いのサーバへの�
 - TLSを使ったFTP（FTPS）にはまだ対応していません。サーバが対応している場合はSFTPを使ってください。
 - Amazon S3とCloudflare R2：1ファイルにつき最大5 GB。
 - AFPはmacOS 26までのみ利用できます。AppleがmacOS 27で削除しました。
+- NFSはmacOS 26以降でのみ利用できます。
