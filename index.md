@@ -1,10 +1,13 @@
-# Nexo Remote
-
-Nexo Remote conecta tu Mac con tus servidores (SFTP, FTP, WebDAV, Amazon S3, Cloudflare R2…) y los muestra en Finder.
-
-- [Soporte](soporte.md)
-- [Política de privacidad](privacidad.md)
-
+---
+lang: es
+doc: index
+title: "Nexo Remote"
+description: "Conecta tu Mac con tus servidores (SFTP, FTP, WebDAV, Amazon S3, Cloudflare R2…) y los muestra en Finder."
 ---
 
-Nexo Remote connects your Mac to your servers and shows them in Finder. [Support](soporte.md) · [Privacy Policy](privacidad.md)
+# Nexo Remote
+
+Conecta tu Mac con tus servidores (SFTP, FTP, WebDAV, Amazon S3, Cloudflare R2…) y los muestra en Finder.
+
+- [Soporte](soporte.html#es)
+- [Política de privacidad](privacidad.html#es)

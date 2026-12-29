@@ -1,2 +1,8 @@
 title: Nexo Remote
 theme: jekyll-theme-primer
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
